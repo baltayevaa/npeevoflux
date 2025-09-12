@@ -164,3 +164,39 @@ evoflux.egg-info/
 # & tem
 .ipynb_checkpoints/
 .inpyb        .DS_Store
+# large data & artifacts
+data/
+outputs/
+checkpoints/
+models/
+logs/
+npe_models/
+cnn_weights/
+snpe_weights/
+examples/
+evoflux.egg-info/
+
+# big file types
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.zip
+*.tar
+*.tar.gz
+*.gz
+*.bz2
+*.7z
+*.nc
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# & tem
+.ipynb_checkpoints/
+.inpyb        .DS_Store
