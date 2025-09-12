@@ -1,0 +1,5 @@
+n_patients: 20
+mean_wasserstein: 0.0016209540527340892
+median_wasserstein: 0.0011456472038035756
+mean_computation_time: 80.50095204114913
+median_computation_time: 79.71582996845245
